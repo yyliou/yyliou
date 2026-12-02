@@ -275,7 +275,7 @@ header-includes:
 \begin{tabular}{@{}>{\raggedleft\arraybackslash}p{\datecol}@{\hspace{\cvsectionsep}}*{4}{>{\centering\arraybackslash}p{\coursecol}}@{}}
  & \parbox[b]{\coursecol}{\centering \href{https://yyliou.github.io/stat}{統計學 (1)}\par{\footnotesize 大學部\par 上學期，2 學分\par}} & \parbox[b]{\coursecol}{\centering \href{https://yyliou.github.io/stat}{統計學 (2)}\par{\footnotesize 大學部\par 下學期，2 學分\par}} & \parbox[b]{\coursecol}{\centering \href{https://yyliou.github.io/da}{數據分析}\par{\footnotesize 大學部\par 上學期，2 學分\par}} & \parbox[b]{\coursecol}{\centering \href{https://yyliou.github.io/pa}{程式設計應用}\par{\footnotesize 大學部\par 下學期，2 學分\par}} \\
 \noalign{\vskip 1pt}\cline{2-5}\noalign{\vskip 3pt}
-\tightCJK{115學年} & 待公布~(54) & -- & 待公布~(54) & -- \\
+\tightCJK{115學年} & 待公布~(54) & 預定開課 & 待公布~(54) & 預定開課 \\
 \tightCJK{114學年} & \href{https://yyliou.github.io/yyliou/cv/cert/teaching/stat-2025-fall.pdf}{4.57/5}~(51) & \href{https://yyliou.github.io/yyliou/cv/cert/teaching/stat-2026-spring.pdf}{4.64/5}~(49) & \href{https://yyliou.github.io/yyliou/cv/cert/teaching/da-2025-fall.pdf}{4.58/5}~(48) & \href{https://yyliou.github.io/yyliou/cv/cert/teaching/pa-2026-spring.pdf}{4.52/5}~(42) \\
 \tightCJK{113學年} & \href{https://yyliou.github.io/yyliou/cv/cert/teaching/stat-2024-fall.pdf}{4.40/5}~(44) & \href{https://yyliou.github.io/yyliou/cv/cert/teaching/stat-2025-spring.pdf}{4.62/5}~(46) & \href{https://yyliou.github.io/yyliou/cv/cert/teaching/da-2024-fall.pdf}{4.52/5}~(58) & \href{https://yyliou.github.io/yyliou/cv/cert/teaching/pa-2025-spring.pdf}{4.67/5}~(37) \\
 \tightCJK{112學年} & -- & -- & -- & \href{https://yyliou.github.io/yyliou/cv/cert/teaching/pa-2024-spring.pdf}{4.47/5}~(30) \\
