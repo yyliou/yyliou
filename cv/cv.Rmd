@@ -213,7 +213,7 @@ Environmental Economics and Natural Resource Management; Transportation Economic
 
 `\dated{2025}{`{=latex}[Conference Travel Scholarship](https://yyliou.github.io/yyliou/cv/cert/award-2025-alumni-conference-travel.pdf), National Alumni Association of the Department of Agricultural Economics, National Taiwan University (US\$300)`}`{=latex}
 
-`\dated{2022--2023}{`{=latex}[Sun Yun-Suan Research Grant](https://www.cna.com.tw/news/aipl/202210110247.aspx), National Policy Foundation (US\$2,930)`}`{=latex}
+`\dated{2022--2023}{`{=latex}[Sun Yun-Suan Research Grant](https://www.cna.com.tw/news/aipl/202210110247.aspx), National Policy Foundation (one of six recipients, US\$2,930)`}`{=latex}
 
 `\dated{2019}{`{=latex}[2018 Altruistic Award](https://yyliou.github.io/yyliou/cv/cert/award-2019-altruistic.pdf), National Taiwan University (US\$90)`}`{=latex}
 
@@ -242,7 +242,7 @@ Environmental Economics and Natural Resource Management; Transportation Economic
 ## Refereed Conference Presentations
 
 ```{=latex}
-\begin{hanglist}
+\begin{hanglist}\interlinepenalty=10000
 ```
 
 `\hangitem{12.}`{=latex}`\speaker{Chang, Hung-Hao}`{=latex}, **Yu-You Liou**, and Chad D. Meyerhoefer. "[Air pollution during religious holidays: Evidence from Tomb-Sweeping Day](https://ssrn.com/abstract=4984614)." \newline 20th EAEA International Convention (2025), Manila. \newline 99th Annual Conference of WEAI (2024), Seattle.
@@ -393,7 +393,7 @@ Coverage of "The causal effects of removing Hook-Turn regulation on road safety,
 
 `\dated{May 1, 2026}{`{=latex}Meihua News, "[NTU study finds removing the motorcycle hook-turn cuts accidents 21%; Ministry of Transportation rules out a nationwide removal](https://www.i-meihua.com/Article/Detail/48168)"`}`{=latex}
 
-`\dated{Apr 30, 2026}{`{=latex}Storm Media, "[Is removing the motorcycle hook-turn safer? NTU study finds accidents down 21% and medical costs down 4.7%](https://www.storm.mg/article/11126855)"`}`{=latex}
+`\dated{Apr 30, 2026}{`{=latex}Storm Media, "[Is removing the motorcycle hook-turn safer? NTU study finds accidents down 21% and medical costs down 4.7%](https://www.storm.mg/article/11126855)" (100,153 views by Dec\ 4,\ 2026)`}`{=latex}
 
 `\dated{Apr 29, 2026}{`{=latex}National Taiwan University press release, "[How can institutional reform improve road safety?](https://www.ntu.edu.tw/spotlight/2026/2482_20260429.html)"`}`{=latex}
 
