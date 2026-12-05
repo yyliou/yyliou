@@ -87,7 +87,7 @@ header-includes:
 
 `\dated{\mbox{108年–迄今}}{`{=latex}國立臺灣大學生物資源暨農學院農業經濟學系，研究助理及教學助理`}`{=latex}
 
-`\dated{\mbox{113年–迄今}}{`{=latex}國立臺灣大學生物資源暨農學院農業零碳技術與管理創新研究中心，研究助理`}`{=latex}
+`\dated{\mbox{112年–迄今}}{`{=latex}國立臺灣大學生物資源暨農學院農業零碳技術與管理創新研究中心，研究助理`}`{=latex}
 
 `\dated{\mbox{113年–迄今}}{`{=latex}實踐大學國際企業英語學士學位學程，[兼任講師](https://yyliou.github.io/yyliou/cv/doc/appointment-letters.pdf)（全英語授課）`}`{=latex}
 

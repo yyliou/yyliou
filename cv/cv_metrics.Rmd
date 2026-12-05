@@ -86,7 +86,7 @@ header-includes:
 
 `\dated{2019--present}{`{=latex}*National Taiwan University*, College of Bioresources and Agriculture, Department of Agricultural Economics \newline Research & Teaching Assistant`}`{=latex}
 
-`\dated{2024--present}{`{=latex}*National Taiwan University*, College of Bioresources and Agriculture, Agricultural Net-Zero Carbon Technology and Management Innovation Research Center \newline Research Assistant`}`{=latex}
+`\dated{2023--present}{`{=latex}*National Taiwan University*, College of Bioresources and Agriculture, Agricultural Net-Zero Carbon Technology and Management Innovation Research Center \newline Research Assistant`}`{=latex}
 
 `\dated{2024--present}{`{=latex}*Shih Chien University*, English Taught Program in International Business \newline{} [Adjunct Lecturer](https://yyliou.github.io/yyliou/cv/doc/appointment-letters.pdf) (English-medium instruction)`}`{=latex}
 
