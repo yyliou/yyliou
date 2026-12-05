@@ -172,9 +172,9 @@ header-includes:
 
 `\hangitem{7.}`{=latex}Green gentrification beyond the city: The impacts of ecosystem investment on housing markets and agricultural community dynamics (with Hung-Hao Chang).（\journal{Ecosystem Services}，第一輪修訂中）
 
-`\hangitem{6.}`{=latex}Does adopting a forest restoration program affect firms' financial performance? A doubly robust machine learning approach (with Hung-Hao Chang and Hsiao-Chiao Sun).\mbox{（審查中）}
+`\hangitem{6.}`{=latex}Cleaner air and smaller transfers: Housing-market responses to a coal-reduction policy (with Hung-Hao Chang and David Zilberman).（\journal{Habitat International}，第一輪修訂中）
 
-`\hangitem{5.}`{=latex}Cleaner air and smaller transfers: Housing-market responses to a coal-reduction policy (with Hung-Hao Chang and David Zilberman).\mbox{（審查中）}
+`\hangitem{5.}`{=latex}Does adopting a forest restoration program affect firms' financial performance? A doubly robust machine learning approach (with Hung-Hao Chang and Hsiao-Chiao Sun).\mbox{（審查中）}
 
 `\hangitem{4.}`{=latex}From gasoline to electric: Economic and environmental impacts of taxi electrification (with Hung-Hao Chang).\mbox{（準備投稿中）}
 
@@ -215,10 +215,10 @@ header-includes:
 ## **受邀演講**
 
 ```{=latex}
-\begin{hanglist}
+\begin{hanglist}\interlinepenalty=10000
 ```
 
-`\hangitem{2.}`{=latex}`\presenter{Liou, Yu-You}`{=latex}. "The environmental economics of urban transport: Three essays on fare policy, vehicle electrification, and transit disruption in Taiwan." \newline 國立臺灣大學農業經濟學系專題討論（\tightCJK{2026年11月}），臺北。 \newline 國立臺灣大學農業經濟學系農業政策課程（\tightCJK{2026年10月}），臺北。
+`\hangitem{2.}`{=latex}`\presenter{Liou, Yu-You}`{=latex}. "The environmental economics of urban transport: Three essays on fare policy, vehicle electrification, and transit disruption in Taiwan." \newline 國立臺灣大學農業經濟學系專題討論（\tightCJK{2026年11月}），臺北。 \newline 國立臺灣大學農業經濟學系農業政策課程（\tightCJK{2026年10月}），臺北。`\nopagebreak`{=latex}
 
 `\hangitem{1.}`{=latex}`\presenter{劉昱佑}`{=latex}。「所得分配的空間相關性：以臺中市為例」。 \newline 私立明道高級中學寒假 Intro-MUN 閉幕演講（\tightCJK{2022年2月}），臺中。
 
@@ -229,7 +229,7 @@ header-includes:
 ## **審查制研討會論文發表**
 
 ```{=latex}
-\begin{hanglist}
+\begin{hanglist}\interlinepenalty=10000
 ```
 
 `\hangitem{12.}`{=latex}`\speaker{Chang, Hung-Hao}`{=latex}, **Yu-You Liou**, and Chad D. Meyerhoefer. "[Air pollution during religious holidays: Evidence from Tomb-Sweeping Day](https://ssrn.com/abstract=4984614)." \newline 20th EAEA International Convention (2025), Manila. \newline 99th Annual Conference of WEAI (2024), Seattle.
@@ -252,7 +252,7 @@ header-includes:
 
 `\hangitem{3.}`{=latex}`\speaker{何驊哲}`{=latex}、**劉昱佑**。「新人光環對於當選可能之影響：\tightCJK{2009-2022年}臺灣縣市議員選舉的實證研究」。 \newline 第十五屆國會國際學術研討會（2023），臺北。
 
-`\hangitem{2.}`{=latex}`\presenter{劉昱佑}`{=latex}、張宏浩。「以非階層式群集分析研究農產品之消費行為——農產品銷售平台的實證分析」。 \newline \tightCJK{2020年}臺灣農村經濟學會年會暨學術研討會，臺北。
+`\hangitem{2.}`{=latex}`\presenter{劉昱佑}`{=latex}、張宏浩。「以非階層式群集分析研究農產品之消費行為——農產品銷售平台的實證分析」。 \newline \tightCJK{2020年}臺灣農村經濟學會年會暨學術研討會，臺北。`\nopagebreak`{=latex}
 
 `\hangitem{1.}`{=latex}`\presenter{劉昱佑}`{=latex}、陳林松。「生產力對於臺灣國內生產毛額的貢獻度（1981-2018）」。 \newline \tightCJK{2019年}生產力與效率學術研討會，臺北。
 

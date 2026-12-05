@@ -179,9 +179,9 @@ Environmental Economics and Natural Resource Management; Transportation Economic
 
 `\hangitem{7.}`{=latex}Green gentrification beyond the city: The impacts of ecosystem investment on housing markets and agricultural community dynamics (with Hung-Hao Chang). (\journal{Ecosystem Services}, first-round revision)
 
-`\hangitem{6.}`{=latex}Does adopting a forest restoration program affect firms' financial performance? A doubly robust machine learning approach (with Hung-Hao Chang and Hsiao-Chiao Sun). (under review)
+`\hangitem{6.}`{=latex}Cleaner air and smaller transfers: Housing-market responses to a coal-reduction policy (with Hung-Hao Chang and David Zilberman). (\journal{Habitat International}, first-round revision)
 
-`\hangitem{5.}`{=latex}Cleaner air and smaller transfers: Housing-market responses to a coal-reduction policy (with Hung-Hao Chang and David Zilberman). (under review)
+`\hangitem{5.}`{=latex}Does adopting a forest restoration program affect firms' financial performance? A doubly robust machine learning approach (with Hung-Hao Chang and Hsiao-Chiao Sun). (under review)
 
 `\hangitem{4.}`{=latex}From gasoline to electric: Economic and environmental impacts of taxi electrification (with Hung-Hao Chang). (in preparation for submission)
 

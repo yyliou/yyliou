@@ -180,9 +180,9 @@ header-includes:
 
 `\hangitem{7.}`{=latex}Green gentrification beyond the city: The impacts of ecosystem investment on housing markets and agricultural community dynamics (with Hung-Hao Chang).（\journal{Ecosystem Services}，第一輪修訂中）
 
-`\hangitem{6.}`{=latex}Does adopting a forest restoration program affect firms' financial performance? A doubly robust machine learning approach (with Hung-Hao Chang and Hsiao-Chiao Sun).\mbox{（審查中）}
+`\hangitem{6.}`{=latex}Cleaner air and smaller transfers: Housing-market responses to a coal-reduction policy (with Hung-Hao Chang and David Zilberman).（\journal{Habitat International}，第一輪修訂中）
 
-`\hangitem{5.}`{=latex}Cleaner air and smaller transfers: Housing-market responses to a coal-reduction policy (with Hung-Hao Chang and David Zilberman).\mbox{（審查中）}
+`\hangitem{5.}`{=latex}Does adopting a forest restoration program affect firms' financial performance? A doubly robust machine learning approach (with Hung-Hao Chang and Hsiao-Chiao Sun).\mbox{（審查中）}
 
 `\hangitem{4.}`{=latex}From gasoline to electric: Economic and environmental impacts of taxi electrification (with Hung-Hao Chang).\mbox{（準備投稿中）}
 
