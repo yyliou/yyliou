@@ -263,13 +263,13 @@ Environmental Economics and Natural Resource Management; Transportation Economic
 
 `\hangitem{6.}`{=latex}`\presenter{Liou, Yu-You}`{=latex}, and Hung-Hao Chang. "The long-term effects of early-life malaria exposure on farm households' resource allocation." \newline International Conference on Agricultural and Environmental Economics (2023), Taipei.
 
-`\hangitem{5.}`{=latex}`\presenter{Liou, Yu-You}`{=latex}. "Adaptation behavior of public mobility under climate change: Empirical evidence on Taipei Metro." \newline International Conference on Business and Management for Graduate Students (2023), Taipei.
+`\hangitem{5.}`{=latex}`\presenter{Liou, Yu-You}`{=latex}. "Adaptation behavior of public mobility under climate change: Empirical evidence on Taipei Metro." \newline 2nd International Conference on Business and Management for Graduate Students (2023), Taipei.
 
 `\hangitem{4.}`{=latex}`\presenter{劉昱佑}`{=latex}。「選舉投票行為的時、空路徑依賴：\tightCJK{2022年}臺北市長選舉的實證分析」。 \newline{} [**Liou, Yu-You**. "Path dependency of spatiotemporal voting behavior: An empirical analysis of the 2022 Taipei mayoral election."] \newline 15th International Conference on Parliamentary Studies (2023), Taipei.
 
 `\hangitem{3.}`{=latex}`\speaker{何驊哲}`{=latex}、**劉昱佑**。「新人光環對於當選可能之影響：\tightCJK{2009-2022年}臺灣縣市議員選舉的實證研究」。 \newline{} [Ho, Hua-Che, and **Yu-You Liou**. "The impact of 'newcomer aura' on election probability: An empirical study of Taiwan's councilor elections (2009--2022)."] \newline 15th International Conference on Parliamentary Studies (2023), Taipei.
 
-`\hangitem{2.}`{=latex}`\presenter{劉昱佑}`{=latex}、張宏浩。「以非階層式群集分析研究農產品之消費行為——農產品銷售平台的實證分析」。 \newline{} [**Liou, Yu-You**, and Hung-Hao Chang. "A non-hierarchical clustering analysis of consumer behavior in agricultural products."] \newline 2020 Annual Conference of the Taiwan Rural Economics Society, Taipei.
+`\hangitem{2.}`{=latex}`\presenter{劉昱佑}`{=latex}、張宏浩。「以非階層式群集分析研究農產品之消費行為——農產品銷售平台的實證分析」。 \newline{} [**Liou, Yu-You**, and Hung-Hao Chang. "A non-hierarchical clustering analysis of consumer behavior in agricultural products."] \newline 2020 Annual Conference of the Rural Economics Society of Taiwan, Taipei.
 
 `\hangitem{1.}`{=latex}`\presenter{劉昱佑}`{=latex}、陳林松。「生產力對於臺灣國內生產毛額的貢獻度（1981-2018）」。 \newline{} [**Liou, Yu-You**, and Linsong Chen. "The contribution of productivity to Taiwan's GDP growth: An empirical analysis (1981--2018)."] \newline 2019 Taiwan Productivity and Efficiency Conference, Taipei.
 
@@ -372,7 +372,7 @@ Environmental Economics and Natural Resource Management; Transportation Economic
 # Media Citations
 
 ```{=latex}
-\begingroup\raggedright
+\begingroup\raggedright\interlinepenalty=10000
 ```
 
 Coverage of "The causal effects of removing Hook-Turn regulation on road safety," `\mbox{\journal{Transportation Research Part A}}`{=latex} (2026) \newline <https://doi.org/10.1016/j.tra.2026.104860>`\nopagebreak`{=latex}
@@ -411,17 +411,63 @@ Coverage of "The causal effects of removing Hook-Turn regulation on road safety,
 \noindent\textit{\small Note: Except for Taiwan News, the articles are in Chinese; titles are translated.}
 ```
 
-# Skills & Interests
+# Academic Activities
+
+## Conferences
 
 ```{=latex}
 \begingroup\raggedright
 ```
 
-**Languages**: English (Professional Working Proficiency), Mandarin (Native), Hokkien (Intermediate).
+`\dated{2026}{`{=latex}Attendee, Annual Conference and Forum on Sustainable Water Resources of the Rural Economics Society of Taiwan, National Taiwan University, Taipei`}`{=latex}
 
-**Software**: R, Stata, \LaTeX.
+`\dated{2025}{`{=latex}Presenter and Discussant, 20th EAEA International Convention, Ateneo de Manila University, Manila`}`{=latex}
 
-**Licenses**: Tour Manager and Tour Guide, Junior Professional and Technical Examinations, Ministry of Examination (2020).
+`\dated{2025}{`{=latex}Attendee, Lee Teng-hui Memorial Symposium on Agricultural Policy, National Taiwan University, Taipei`}`{=latex}
+
+`\dated{2024}{`{=latex}Presenter and Discussant, 19th EAEA International Convention, Thammasat University, Bangkok`}`{=latex}
+
+`\dated{2024}{`{=latex}Presenter, 16th International Conference on Parliamentary Studies, Soochow University, Taipei`}`{=latex}
+
+`\dated{2023}{`{=latex}Presenter, International Conference on Agricultural and Environmental Economics, National Taiwan University, Taipei`}`{=latex}
+
+`\dated{2023}{`{=latex}Presenter, 2nd International Conference on Business and Management for Graduate Students, Shih Chien University, Taipei`}`{=latex}
+
+`\dated{2023}{`{=latex}Presenter, 15th International Conference on Parliamentary Studies, Soochow University, Taipei`}`{=latex}
+
+`\dated{2020}{`{=latex}Presenter, Annual Conference of the Rural Economics Society of Taiwan, National Taiwan University, Taipei`}`{=latex}
+
+`\dated{2020}{`{=latex}Attendee, Survey Research Methods Workshop: Causal Inference Methods and Applications, Academia Sinica, Taipei`}\nopagebreak`{=latex}
+
+`\dated{2019}{`{=latex}Presenter, Taiwan Productivity and Efficiency Conference, Soochow University, Taipei`}`{=latex}
+
+```{=latex}
+\endgroup
+```
+
+## Memberships
+
+```{=latex}
+\begingroup\raggedright
+```
+
+`\dated{2023--present}{`{=latex}Student Member, Taiwan Association of Input-Output Studies`}`{=latex}
+
+```{=latex}
+\endgroup
+```
+
+# Skills & Interests
+
+```{=latex}
+\begingroup\raggedright\interlinepenalty=10000
+```
+
+**Languages**: English (Professional Working Proficiency), Mandarin (Native), Hokkien (Intermediate).`\nopagebreak`{=latex}
+
+**Software**: R, Stata, \LaTeX.`\nopagebreak`{=latex}
+
+**Licenses**: Tour Manager and Tour Guide, Junior Professional and Technical Examinations, Ministry of Examination (2020).`\nopagebreak`{=latex}
 
 **Hiking**: [Tamsui-Kavalan Trails](https://yyliou.github.io/yyliou/cv/cert/hiking-2026-tamsui-kavalan.jpg), [Taipei Grand Trail](https://yyliou.github.io/yyliou/cv/cert/hiking-2026-taipei-grand-trail.jpg) (2026), [Smile Trails](https://yyliou.github.io/yyliou/cv/cert/hiking-2026-smile-trails.jpg) (2026).
 
