@@ -37,7 +37,7 @@ header-includes:
   - \definecolor{cvlink}{HTML}{2D3E54}
   - \newif\ifnumlistfirst
   - \newcommand{\numlistgap}{\ifnumlistfirst\global\numlistfirstfalse\else\vspace{2pt}\fi}
-  - \newenvironment{hanglist}{\par\setlength{\parindent}{0pt}\global\numlistfirsttrue}{\par}
+  - \newenvironment{hanglist}{\par\setlength{\parindent}{0pt}\interlinepenalty=10000\global\numlistfirsttrue}{\par}
   - \newcommand{\numbox}[1]{\leavevmode\rlap{#1}\hskip2.0em\relax}
   - \newcommand{\hangitem}[1]{\numlistgap\noindent\hangindent=2.0em\hangafter=1\numbox{#1}}
   - \newcommand{\tightCJK}[1]{{\xeCJKsetup{CJKecglue={}}#1}}
@@ -101,7 +101,7 @@ header-includes:
 \begin{hanglist}
 ```
 
-`\hangitem{15.}`{=latex}Chang, Hung-Hao\corr{}, and **Yu-You Liou**. Forthcoming. "Does the development of aquavoltaics policy affect farmland price?" \journal{Land Economics}, 103(3), 2027.
+`\hangitem{15.}`{=latex}Chang, Hung-Hao\corr{}, and **Yu-You Liou**. 2026. "Does the development of aquavoltaics policy affect farmland price?" \journal{Land Economics}. Advance online publication. \newline <https://doi.org/10.3368/le.103.3.091525-0080R2>
 
 `\hangitem{14.}`{=latex}**Liou, Yu-You**, and Hung-Hao Chang\corr{}. 2027. "The effects of enhancing pedestrian-protective infrastructure on intersection safety." \journal{Transport Policy}, 190, 104468. \newline <https://doi.org/10.1016/j.tranpol.2026.104468>
 
