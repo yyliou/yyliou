@@ -428,6 +428,23 @@ header-includes:
 \endgroup
 ```
 
+# 研究所主要修習課程
+
+```{=latex}
+\noindent{\renewcommand{\arraystretch}{1.15}%
+\begin{tabular*}{\linewidth}{@{}l@{\hspace{1.5em}}l@{\extracolsep{\fill}}c@{}}
+{\small 課號} & {\small 課程名稱} & {\small 成績} \\
+\noalign{\vskip 1pt}\hline\noalign{\vskip 3pt}
+ECON 8810、8811 & \tightCJK{個體經濟理論一A、一B} & A、B+ \\
+ECON 8814、8815 & \tightCJK{總體經濟理論一A、一B} & A、A+ \\
+ECON 7218 & 計量經濟學計算方法 & A$-$ \\
+AGEC 8005、8034 & 計量經濟學專論、專論二 & A+、A+ \\
+AGEC 8010、8011 & 生產經濟學一、二 & A+、A+ \\
+AGEC 5019、5020 & 高等統計學一、二 & A、A \\
+IB 7053 & 實分析與機率 & A+ \\
+\end{tabular*}}\par
+```
+
 # 技能與興趣
 
 **語言**：英語（專業工作能力）、中文（母語）、閩南語（中等）`\nopagebreak`{=latex}

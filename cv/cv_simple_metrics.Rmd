@@ -451,6 +451,23 @@ Coverage of "The causal effects of removing Hook-Turn regulation on road safety,
 \endgroup
 ```
 
+# Selected Graduate Coursework
+
+```{=latex}
+\noindent{\renewcommand{\arraystretch}{1.15}%
+\begin{tabular*}{\linewidth}{@{}l@{\hspace{1.5em}}l@{\extracolsep{\fill}}c@{}}
+\textit{\small Course no.} & \textit{\small Course} & \textit{\small Grade} \\
+\noalign{\vskip 1pt}\hline\noalign{\vskip 3pt}
+ECON 8810, 8811 & Microeconomic Theory (I) A, B & A, B+ \\
+ECON 8814, 8815 & Macroeconomic Theory (I) A, B & A, A+ \\
+ECON 7218 & Computational Methods for Econometrics & A$-$ \\
+AGEC 8005, 8034 & Econometrics (I), (II) & A+, A+ \\
+AGEC 8010, 8011 & Production Economics (I), (II) & A+, A+ \\
+AGEC 5019, 5020 & Advanced Statistics (I), (II) & A, A \\
+IB 7053 & Real Analysis and Probability & A+ \\
+\end{tabular*}}\par
+```
+
 # Skills & Interests
 
 ```{=latex}
