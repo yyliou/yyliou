@@ -443,6 +443,8 @@ Coverage of "The causal effects of removing Hook-Turn regulation on road safety,
 \begingroup\raggedright
 ```
 
+`\dated{2027--present}{`{=latex}Student Member, The Agricultural Economics Society of Japan`}\nopagebreak`{=latex}
+
 `\dated{2023--present}{`{=latex}Student Member, Taiwan Association of Input-Output Studies`}`{=latex}
 
 ```{=latex}

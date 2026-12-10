@@ -428,6 +428,8 @@ header-includes:
 \begingroup\raggedright
 ```
 
+`\dated{\mbox{116年–迄今}}{`{=latex}日本農業經濟學會，學生會員`}\nopagebreak`{=latex}
+
 `\dated{\mbox{112年–迄今}}{`{=latex}臺灣產業關聯學會，學生會員`}`{=latex}
 
 ```{=latex}
