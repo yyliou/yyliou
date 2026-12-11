@@ -165,7 +165,7 @@ Environmental Economics and Natural Resource Management; Transportation Economic
 \begin{hanglist}
 ```
 
-`\hangitem{9.}`{=latex}Do consumption vouchers benefit agricultural cooperatives? Causal evidence from farmers' associations (with Hung-Hao Chang and Karin Wu). (\journal{Food Policy}, second-round revision)
+`\hangitem{9.}`{=latex}Do consumption vouchers benefit agricultural cooperatives? Causal evidence from farmers' associations (with Hung-Hao Chang and Karin Wu). (\journal{Food Policy}, third-round revision)
 
 `\hangitem{8.}`{=latex}Technology adoption of environmentally controlled housing system and the distribution of farm revenue (with Hung-Hao Chang). (\journal{Technological Forecasting and Social Change}, first-round revision)
 
