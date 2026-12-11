@@ -100,7 +100,7 @@ Environmental Economics and Natural Resource Management; Transportation Economic
 \begin{hanglist}
 ```
 
-`\hangitem{11.}`{=latex}Chang, Hung-Hao\corr{}, and **Yu-You Liou**. 2026. "Does the development of aquavoltaics policy affect farmland price?" \journal{Land Economics}. Advance online publication. \newline <https://doi.org/10.3368/le.103.3.091525-0080R2>
+`\hangitem{11.}`{=latex}Chang, Hung-Hao\corr{}, and **Yu-You Liou**. 2026. "Does the development of aquavoltaics policy affect farmland price?" \journal{Land Economics}, 103(3). Advance online publication. \newline <https://doi.org/10.3368/le.103.3.091525-0080R2>
 
 `\hangitem{10.}`{=latex}**Liou, Yu-You**, and Hung-Hao Chang\corr{}. 2027. "The effects of enhancing pedestrian-protective infrastructure on intersection safety." \journal{Transport Policy}, 190, 104468. \newline <https://doi.org/10.1016/j.tranpol.2026.104468>
 
