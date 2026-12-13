@@ -201,7 +201,7 @@ Environmental Economics and Natural Resource Management; Transportation Economic
 
 `\dated{2026}{`{=latex}2026 Asia Bank Scholarship, National Taiwan University (sole recipient college-wide, awarded for publications, US\$3,050)`}`{=latex}
 
-`\dated{2026}{`{=latex}[2026 Research Report Data Utilization Award, Excellence Award](https://yyliou.github.io/yyliou/cv/cert/award-2026-taipei-data-utilization.pdf), Taipei City Government (one of two Excellence Award recipients, US\$910)`}`{=latex}
+`\dated{2026}{`{=latex}[2026 Research Report Data Utilization Award, Excellence Award](https://yyliou.github.io/yyliou/cv/cert/award-2026-taipei-data-utilization.pdf), Taipei City Government (one of two Excellence Award recipients, US\$910; shared with Man-Keun Kim, Hung-Hao Chang, and Ruey-Wan Liou)`}`{=latex}
 
 `\dated{2026}{`{=latex}[2025 Doctoral Student Academic Paper Award](https://yyliou.github.io/yyliou/cv/cert/award-2025-student-academic-paper.pdf), College of Bioresources and Agriculture, National Taiwan University (US\$240)`}`{=latex}
 
@@ -274,7 +274,7 @@ Environmental Economics and Natural Resource Management; Transportation Economic
 ```
 
 ```{=latex}
-\vspace{2pt}
+\nopagebreak\vspace{2pt}
 \noindent\textit{\small Note: * denotes the presenter.}
 ```
 
@@ -312,7 +312,7 @@ Environmental Economics and Natural Resource Management; Transportation Economic
 
 # Research Projects
 
-`{\raggedright `{=latex}[Research Assistant to Prof. Hung-Hao Chang](https://yyliou.github.io/yyliou/cv/cert/ra-ntu-projects.pdf), Department of Agricultural Economics, National Taiwan University`\par}`{=latex}
+`{\raggedright\interlinepenalty=10000 `{=latex}[Research Assistant to Prof. Hung-Hao Chang](https://yyliou.github.io/yyliou/cv/cert/ra-ntu-projects.pdf), Department of Agricultural Economics, National Taiwan University`\par\nopagebreak}`{=latex}
 
 ```{=latex}
 \begin{hanglist}

@@ -198,7 +198,7 @@ header-includes:
 
 `\dated{\mbox{115年}}{`{=latex}國立臺灣大學，\tightCJK{115學年度}亞細亞銀行獎學金（全院一名，以論文發表獲選，\hspace{0pt plus 1fil}\penalty0\hspace{0pt plus -1fil}新臺幣 100,000 元）`}`{=latex}
 
-`\dated{\mbox{115年}}{`{=latex}臺北市政府，[\tightCJK{115年度}獎勵研究報告運用資料優等獎](https://yyliou.github.io/yyliou/cv/cert/award-2026-taipei-data-utilization.pdf)（兩名之一，\hspace{0pt plus 1fil}\penalty0\hspace{0pt plus -1fil}新臺幣 30,000 元）`}`{=latex}
+`\dated{\mbox{115年}}{`{=latex}臺北市政府，[\tightCJK{115年度}獎勵研究報告運用資料優等獎](https://yyliou.github.io/yyliou/cv/cert/award-2026-taipei-data-utilization.pdf)（兩名之一，\hspace{0pt plus 1fil}\penalty0\hspace{0pt plus -1fil}新臺幣 30,000 元；與 Man-Keun Kim、張宏浩、劉瑞文共同獲獎）`}`{=latex}
 
 `\dated{\mbox{115年}}{`{=latex}國立臺灣大學生物資源暨農學院，[\tightCJK{114學年度}博士班學生學術論文獎](https://yyliou.github.io/yyliou/cv/cert/award-2025-student-academic-paper.pdf)（新臺幣 8,000 元）`}`{=latex}
 
@@ -265,7 +265,7 @@ header-includes:
 ```
 
 ```{=latex}
-\vspace{2pt}
+\nopagebreak\vspace{2pt}
 \noindent\textit{\small \tightCJK{註：標*者為報告者。}}
 ```
 
