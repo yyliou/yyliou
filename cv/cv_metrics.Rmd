@@ -189,7 +189,7 @@ Environmental Economics and Natural Resource Management; Transportation Economic
 
 `\hangitem{2.}`{=latex}The spatial reach of metro-led development: Housing gains and traffic-safety costs by station accessibility (with Hung-Hao Chang). (in preparation for submission)
 
-`\hangitem{1.}`{=latex}Farm profitability, risk premium, and carbon emissions of organic rice farming: Implications for optimal policy design (with Hung-Hao Chang). (in preparation for submission)
+`\hangitem{1.}`{=latex}Farm profitability, risk premium, and carbon emissions of organic rice farming: Implications for optimal policy design (with Hung-Hao Chang and David R.\ Just). (in preparation for submission)
 
 ```{=latex}
 \end{hanglist}

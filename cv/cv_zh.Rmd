@@ -186,7 +186,7 @@ header-includes:
 
 `\hangitem{2.}`{=latex}The spatial reach of metro-led development: Housing gains and traffic-safety costs by station accessibility (with Hung-Hao Chang).\mbox{（準備投稿中）}
 
-`\hangitem{1.}`{=latex}Farm profitability, risk premium, and carbon emissions of organic rice farming: Implications for optimal policy design (with Hung-Hao Chang).\mbox{（準備投稿中）}
+`\hangitem{1.}`{=latex}Farm profitability, risk premium, and carbon emissions of organic rice farming: Implications for optimal policy design (with Hung-Hao Chang and David R.\ Just).\mbox{（準備投稿中）}
 
 ```{=latex}
 \end{hanglist}
