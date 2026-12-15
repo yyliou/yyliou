@@ -355,7 +355,7 @@ Environmental Economics and Natural Resource Management; Transportation Economic
 
 `\dated{2019--2021}{`{=latex}[Youth Commissioner, Issue Group](https://yyliou.github.io/yyliou/cv/cert/service-2019-taichung-youth-advisory.pdf), 1st Youth Affairs Advisory Committee, Taichung City Government`}`{=latex}
 
-`\dated{2018--2019}{`{=latex}[Youth Representative](https://yyliou.github.io/yyliou/cv/cert/service-2018-taichung-youth-review.pdf), 3rd Youth Affairs Review Committee, Taichung City Government`}`{=latex}
+`\dated{2016--2019}{`{=latex}[Youth Representative](https://yyliou.github.io/yyliou/cv/cert/service-2018-taichung-youth-review.pdf), 1st--3rd Youth Affairs Review Committees, Taichung City Government`}`{=latex}
 
 ```{=latex}
 \endgroup
