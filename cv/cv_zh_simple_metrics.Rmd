@@ -303,7 +303,9 @@ header-includes:
 
 ```{=latex}
 \begin{hanglist}
-\projitem{推動花東地區有機農業淨零轉型策略，\mbox{農業部農糧署}}{115年}
+\projitem{因應淨零政策之食農體系的調適與建議( IV )，\mbox{國家科學及技術委員會}，\mbox{\href{https://www.grb.gov.tw/search/planDetail?id=19256037}{NSTC115-2119-M002-008}}}{116年}
+\projitem{陸域風電廠對農家經濟之影響-以臺灣為例，\mbox{國家科學及技術委員會}，\mbox{\href{https://www.grb.gov.tw/search/planDetail?id=19560070}{NSTC115-2410-H002-196}}}{116年}
+\projitem{推動花東地區有機農業淨零轉型策略，\mbox{農業部農糧署}}{115年–116年}
 \projitem{專門職業(律師、會計師、建築師及技師)與市場競爭—回顧與前瞻，\mbox{公平交易委員會}，\mbox{\href{https://www.grb.gov.tw/search/planDetail?id=19168952}{FTC-115-G01}}}{115年}
 \projitem{溫室氣體自願減量制度精進與自然碳匯碳能量培力，\mbox{環境部氣候變遷署}}{115年}
 \projitem{因應淨零政策之食農體系的調適與建議( III )，\mbox{國家科學及技術委員會}，\mbox{\href{https://www.grb.gov.tw/search/planDetail?id=17692765}{NSTC114-2119-M002-014}}}{115年}

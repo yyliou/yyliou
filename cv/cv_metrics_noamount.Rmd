@@ -318,7 +318,9 @@ Environmental Economics and Natural Resource Management; Transportation Economic
 
 ```{=latex}
 \begin{hanglist}
-\projitem{Strategies for Promoting the Net-Zero Transition of Organic Agriculture in the Hualien--Taitung Region, Agriculture and Food Agency, Ministry of Agriculture}{2026}
+\projitem{Adaptation of Food and Agricultural System to Net Zero Policies (IV), National Science and Technology Council, \mbox{\href{https://www.grb.gov.tw/search/planDetail?id=19256037}{NSTC115-2119-M002-008}}}{2027}
+\projitem{The Effect of Onshore Wind Turbines on Farm Economics --- the Case of Taiwan, National Science and Technology Council, \mbox{\href{https://www.grb.gov.tw/search/planDetail?id=19560070}{NSTC115-2410-H002-196}}}{2027}
+\projitem{Strategies for Promoting the Net-Zero Transition of Organic Agriculture in the Hualien--Taitung Region, Agriculture and Food Agency, Ministry of Agriculture}{2026--2027}
 \projitem{Market Competition and Regulation of Professional Services --- A Retrospective and Prospective Analysis of Lawyers, Accountants, Architects, and Engineers, Fair Trade Commission, \mbox{\href{https://www.grb.gov.tw/search/planDetail?id=19168952}{FTC-115-G01}}}{2026}
 \projitem{Enhancement of the Greenhouse Gas Voluntary Reduction System and Capacity Building for Natural Carbon Sinks, Climate Change Administration, Ministry of Environment}{2026}
 \projitem{Adaptation of Food and Agricultural System to Net Zero Policies (III), National Science and Technology Council, \mbox{\href{https://www.grb.gov.tw/search/planDetail?id=17692765}{NSTC114-2119-M002-014}}}{2026}
