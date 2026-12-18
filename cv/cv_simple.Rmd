@@ -304,7 +304,9 @@ Environmental Economics and Natural Resource Management; Transportation Economic
 
 # Research Projects
 
-`{\raggedright\interlinepenalty=10000 `{=latex}[Research Assistant to Prof. Hung-Hao Chang](https://yyliou.github.io/yyliou/cv/cert/ra-ntu-projects.pdf), Department of Agricultural Economics, National Taiwan University`\par\nopagebreak}`{=latex}
+## Research Assistant
+
+`{\raggedright\interlinepenalty=10000 `{=latex}[Prof. Hung-Hao Chang's research team](https://yyliou.github.io/yyliou/cv/cert/ra-ntu-projects.pdf), Department of Agricultural Economics, National Taiwan University`\par\nopagebreak}`{=latex}
 
 ```{=latex}
 \begin{hanglist}

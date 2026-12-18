@@ -295,7 +295,9 @@ header-includes:
 
 # 研究計畫
 
-[張宏浩教授研究團隊研究助理](https://yyliou.github.io/yyliou/cv/cert/ra-ntu-projects.pdf)，國立臺灣大學農業經濟學系
+## **研究助理**
+
+[張宏浩教授研究團隊](https://yyliou.github.io/yyliou/cv/cert/ra-ntu-projects.pdf)，國立臺灣大學農業經濟學系
 
 ```{=latex}
 \begin{hanglist}
