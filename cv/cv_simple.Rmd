@@ -371,6 +371,10 @@ Coverage of "The causal effects of removing Hook-Turn regulation on road safety,
 
 `\dated{Jul 8, 2026}{`{=latex}TVBS, "[Tainan removes the hook-turn and the accident rate falls 20%; Ministry of Transportation warns against over-interpretation](https://cars.tvbs.com.tw/life/330988)"`}`{=latex}
 
+`\dated{Jul 7, 2026}{`{=latex}TVBS, "[Casualties fall nearly 20% after Tainan removes the hook-turn; experts urge site-specific rules](https://news.tvbs.com.tw/life/3244908)"`}`{=latex}
+
+`\dated{Jun 24, 2026}{`{=latex}Economic Daily News, "[New Power Party’s call to abolish the hook-turn sparks debate; critics say its case runs against public opinion](https://udn.com/news/story/6656/9584690)"`}`{=latex}
+
 `\dated{Jun 13, 2026}{`{=latex}Mirror Media, "[Hook-turn removal trial cuts accidents by 20%; New Power Party criticizes the government response](https://www.mirrormedia.mg/story/20260613edi026)"`}`{=latex}
 
 `\dated{Jun 13, 2026}{`{=latex}ETtoday, "[Accidents fall sharply in Tainan’s trial removal of the mandatory hook-turn; New Power Party urges the Ministry of Transportation to take notice](https://www.ettoday.net/news/20260613/3182661.htm)"`}`{=latex}
@@ -383,6 +387,8 @@ Coverage of "The causal effects of removing Hook-Turn regulation on road safety,
 
 `\dated{Jun 12, 2026}{`{=latex}TVBS, "[NTU data show accidents fell 20% after Tainan removed the hook-turn; New Power Party urges national traffic reform](https://news.tvbs.com.tw/life/3229047)"`}`{=latex}
 
+`\dated{Jun 12, 2026}{`{=latex}Central News Agency, "[Mandatory motorcycle hook-turn sparks debate; New Power Party calls for a reform timeline](https://www.cna.com.tw/news/ahel/202606120147.aspx)"`}`{=latex}
+
 `\dated{May 2, 2026}{`{=latex}ETtoday, "[Accidents down 21% after removing the hook-turn; medical costs cut 4.7%](https://www.ettoday.net/news/20260502/3158984.htm)"`}`{=latex}
 
 `\dated{May 2, 2026}{`{=latex}Liberty Times, "[NTU empirical study finds removing the motorcycle hook-turn safer in specific settings](https://news.ltn.com.tw/news/life/breakingnews/5422721)"`}`{=latex}
@@ -394,6 +400,8 @@ Coverage of "The causal effects of removing Hook-Turn regulation on road safety,
 `\dated{Apr 29, 2026}{`{=latex}National Taiwan University press release, "[How can institutional reform improve road safety?](https://www.ntu.edu.tw/spotlight/2026/2482_20260429.html)"`}`{=latex}
 
 `\dated{Apr 12, 2026}{`{=latex}China Times, "[Removing the motorcycle hook-turn cuts accidents 21%](https://www.chinatimes.com/newspapers/20260412000322-260121)"`}`{=latex}
+
+`\dated{Feb 25, 2026}{`{=latex}ETtoday, "[Accidents down 21% after Tainan removes the hook-turn; Hualien county councilor pledges a review of local traffic rules if elected](https://www.ettoday.net/news/20260225/3122785.htm)"`}`{=latex}
 
 `\dated{Feb 24, 2026}{`{=latex}CNEWS, "[Hualien county councilor calls for science-based traffic policy in review of the motorcycle hook-turn rule](https://cnews.com.tw/250260224a05/)"`}`{=latex}
 

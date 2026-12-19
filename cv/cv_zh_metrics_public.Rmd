@@ -374,6 +374,10 @@ header-includes:
 
 `\dated{\mbox{115年7月8日}}{`{=latex}TVBS，「[台南取消兩段式左轉『事故率降2成』，交通部冷回：勿過度解讀](https://cars.tvbs.com.tw/life/330988)」`}`{=latex}
 
+`\dated{\mbox{115年7月7日}}{`{=latex}TVBS，「[兩段式左轉存廢戰！台南取消後『傷亡降近2成』　專家籲因地制宜](https://news.tvbs.com.tw/life/3244908)」`}`{=latex}
+
+`\dated{\mbox{115年6月24日}}{`{=latex}經濟日報，「[時力喊廢兩段式左轉引討論　外界質疑論述背離民意](https://udn.com/news/story/6656/9584690)」`}`{=latex}
+
 `\dated{\mbox{115年6月13日}}{`{=latex}鏡週刊，「[試辦『取消兩段式左轉』事故大減2成！ 政府回應遭時力重砲](https://www.mirrormedia.mg/story/20260613edi026)」`}`{=latex}
 
 `\dated{\mbox{115年6月13日}}{`{=latex}ETtoday，「[台南試辦『取消強制兩段式左轉』事故數大降　時力籲交通部正視](https://www.ettoday.net/news/20260613/3182661.htm)」`}`{=latex}
@@ -386,6 +390,8 @@ header-includes:
 
 `\dated{\mbox{115年6月12日}}{`{=latex}TVBS，「[台大數據打臉！台南取消『兩段式左轉』事故減兩成　時力促中央交通改革](https://news.tvbs.com.tw/life/3229047)」`}`{=latex}
 
+`\dated{\mbox{115年6月12日}}{`{=latex}中央社，「[機車強制兩段式左轉引發討論　時力籲訂改革期程](https://www.cna.com.tw/news/ahel/202606120147.aspx)」`}`{=latex}
+
 `\dated{\mbox{115年5月2日}}{`{=latex}ETtoday，「[『取消兩段式左轉』事故減21%！台大實證更安全　醫療支出降4.7%](https://www.ettoday.net/news/20260502/3158984.htm)」`}`{=latex}
 
 `\dated{\mbox{115年5月2日}}{`{=latex}自由時報，「[取消機車兩段式左轉降風險？台大實證研究：特定情境下更安全](https://news.ltn.com.tw/news/life/breakingnews/5422721)」`}`{=latex}
@@ -397,6 +403,8 @@ header-includes:
 `\dated{\mbox{115年4月29日}}{`{=latex}國立臺灣大學焦點新聞，「[制度改革如何改善交通安全？臺大研究成果登上國際交通運輸領域傑出期刊](https://www.ntu.edu.tw/spotlight/2026/2482_20260429.html)」`}`{=latex}
 
 `\dated{\mbox{115年4月12日}}{`{=latex}中國時報，「[機車兩段式左轉取消　事故降21%](https://www.chinatimes.com/newspapers/20260412000322-260121)」`}`{=latex}
+
+`\dated{\mbox{115年2月25日}}{`{=latex}ETtoday，「[台南取消兩段式左轉『事故下降21%』　魏嘉賢讚：若執政要在花蓮盤點](https://www.ettoday.net/news/20260225/3122785.htm)」`}`{=latex}
 
 `\dated{\mbox{115年2月24日}}{`{=latex}匯流新聞網，「[檢討機車二段式左轉制存廢　魏嘉賢主張以科學重塑花蓮交通政策](https://cnews.com.tw/250260224a05/)」`}`{=latex}
 
