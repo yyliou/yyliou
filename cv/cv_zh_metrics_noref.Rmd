@@ -210,7 +210,7 @@ header-includes:
 
 `\dated{\mbox{114年}}{`{=latex}實踐大學，[\tightCJK{114學年度}教師全英語授課課程獎勵](https://yyliou.github.io/yyliou/cv/cert/award-2025-emi-teaching.pdf)（1.5 倍鐘點費）`}`{=latex}
 
-`\dated{\mbox{114年}}{`{=latex}國家科學及技術委員會，補助國內研究生出席國際學術會議（`\mbox{NSTC114-2922-I-002-685}`{=latex}，新臺幣 30,000 元）`}`{=latex}
+`\dated{\mbox{114年}}{`{=latex}國家科學及技術委員會，補助國內研究生出席國際學術會議（`\mbox{NSTC 114-2922-I-002-685}`{=latex}，新臺幣 30,000 元）`}`{=latex}
 
 `\dated{\mbox{114年}}{`{=latex}社團法人國立臺灣大學農業經濟學系全國系友會，[母系學生出國參與學術研討會補助獎學金](https://yyliou.github.io/yyliou/cv/cert/award-2025-alumni-conference-travel.pdf)（新臺幣 10,000 元）`}`{=latex}
 
@@ -313,32 +313,32 @@ header-includes:
 
 ```{=latex}
 \begin{hanglist}
-\projitem{因應淨零政策之食農體系的調適與建議( IV )，\mbox{國家科學及技術委員會}，\mbox{\href{https://www.grb.gov.tw/search/planDetail?id=19256037}{NSTC115-2119-M002-008}}}{116年}
-\projitem{陸域風電廠對農家經濟之影響-以臺灣為例，\mbox{國家科學及技術委員會}，\mbox{\href{https://www.grb.gov.tw/search/planDetail?id=19560070}{NSTC115-2410-H002-196}}}{116年}
+\projitem{因應淨零政策之食農體系的調適與建議( IV )，\mbox{國家科學及技術委員會}，\mbox{\href{https://www.grb.gov.tw/search/planDetail?id=19256037}{NSTC 115-2119-M-002-008}}}{116年}
+\projitem{陸域風電廠對農家經濟之影響-以臺灣為例，\mbox{國家科學及技術委員會}，\mbox{\href{https://www.grb.gov.tw/search/planDetail?id=19560070}{NSTC 115-2410-H-002-196}}}{116年}
 \projitem{推動花東地區有機農業淨零轉型策略，\mbox{農業部農糧署}}{115年–116年}
 \projitem{專門職業(律師、會計師、建築師及技師)與市場競爭—回顧與前瞻，\mbox{公平交易委員會}，\mbox{\href{https://www.grb.gov.tw/search/planDetail?id=19168952}{FTC-115-G01}}}{115年}
 \projitem{溫室氣體自願減量制度精進與自然碳匯碳能量培力，\mbox{環境部氣候變遷署}}{115年}
-\projitem{因應淨零政策之食農體系的調適與建議( III )，\mbox{國家科學及技術委員會}，\mbox{\href{https://www.grb.gov.tw/search/planDetail?id=17692765}{NSTC114-2119-M002-014}}}{115年}
-\projitem{漁電共生政策對農地價格之影響-以台灣為例，\mbox{國家科學及技術委員會}，\mbox{\href{https://www.grb.gov.tw/search/planDetail?id=17864383}{NSTC114-2410-H002-244}}}{115年}
+\projitem{因應淨零政策之食農體系的調適與建議( III )，\mbox{國家科學及技術委員會}，\mbox{\href{https://www.grb.gov.tw/search/planDetail?id=17692765}{NSTC 114-2119-M-002-014}}}{115年}
+\projitem{漁電共生政策對農地價格之影響-以台灣為例，\mbox{國家科學及技術委員會}，\mbox{\href{https://www.grb.gov.tw/search/planDetail?id=17864383}{NSTC 114-2410-H-002-244}}}{115年}
 \projitem{研析我國推動增匯策略措施之成本與政策建議-以土壤最佳生產模組案例分析，\mbox{農業部}，\mbox{\href{https://www.grb.gov.tw/search/planDetail?id=18205896}{114農科-13.1.1-永-04}}}{114年}
 \projitem{\tightCJK{114年度}因應國土計畫之農地價格指數應用分析計畫，\mbox{農業部}，\mbox{114農基金-永續-11}}{114年}
-\projitem{因應淨零政策之食農體系的調適與建議( II )，\mbox{國家科學及技術委員會}，\mbox{\href{https://www.grb.gov.tw/search/planDetail?id=16356859}{NSTC113-2119-M002-027}}}{114年}
-\projitem{農業工作者在人力工作媒合平台的勞動供給-以台灣為例，\mbox{國家科學及技術委員會}，\mbox{\href{https://www.grb.gov.tw/search/planDetail?id=16550712}{NSTC113-2410-H002-244}}}{113年–114年}
+\projitem{因應淨零政策之食農體系的調適與建議( II )，\mbox{國家科學及技術委員會}，\mbox{\href{https://www.grb.gov.tw/search/planDetail?id=16356859}{NSTC 113-2119-M-002-027}}}{114年}
+\projitem{農業工作者在人力工作媒合平台的勞動供給-以台灣為例，\mbox{國家科學及技術委員會}，\mbox{\href{https://www.grb.gov.tw/search/planDetail?id=16550712}{NSTC 113-2410-H-002-244}}}{113年–114年}
 \projitem{建立有機農業生態系服務架構、價值調查及量化模組：蔬菜及水稻，\mbox{農業部農糧署}，\mbox{113農再-2.2.2-1.5-糧-004}}{113年}
 \projitem{研析我國推動增匯策略措施之成本與政策建議，\mbox{農業部}，\mbox{\href{https://www.grb.gov.tw/search/planDetail?id=16802633}{113前瞻-18.4.1-永-04}}}{113年}
 \projitem{電動車產業政策與競爭法規範之研究，\mbox{公平交易委員會}，\mbox{\href{https://www.grb.gov.tw/search/planDetail?id=16002886}{FTC-113-G02}}}{113年}
-\projitem{建構以農業有機資材循環利用為基礎之消費生產框架與綠色循環經濟模式-利用農業副資材作為投入之循環經濟分析(子計畫七)，\mbox{科技部}，\mbox{\href{https://www.grb.gov.tw/search/planDetail?id=15427747}{MOST110-2621-M002-018-MY3}}}{113年}
-\projitem{因應淨零政策之食農體系的調適與建議( I )，\mbox{國家科學及技術委員會}，\mbox{\href{https://www.grb.gov.tw/search/planDetail?id=15159348}{NSTC112-2119-M002-025}}}{113年}
+\projitem{建構以農業有機資材循環利用為基礎之消費生產框架與綠色循環經濟模式-利用農業副資材作為投入之循環經濟分析(子計畫七)，\mbox{科技部}，\mbox{\href{https://www.grb.gov.tw/search/planDetail?id=15427747}{MOST 110-2621-M-002-018-MY3}}}{113年}
+\projitem{因應淨零政策之食農體系的調適與建議( I )，\mbox{國家科學及技術委員會}，\mbox{\href{https://www.grb.gov.tw/search/planDetail?id=15159348}{NSTC 112-2119-M-002-025}}}{113年}
 \projitem{我國推動增匯策略措施之成本評估與政策建議，\mbox{行政院農業委員會}，\mbox{\href{https://www.grb.gov.tw/search/planDetail?id=15522634}{112前瞻-18.4.1-氣-n4}}}{112年}
 \projitem{\tightCJK{112年度}「強化農地資源決策評估及永續利用」之「農地價格指數評估與建立」，\mbox{行政院農業委員會}，\mbox{112農基金-1.1-企-10-(2)}}{112年}
 \projitem{大學社會責任實踐計畫【攜手‧雲林-特色農業產區\ 深耕產業鏈結】，\mbox{教育部}，\mbox{112L5A001B}}{112年}
-\projitem{農家繼承的經濟分析-以台灣為例，\mbox{科技部}，\mbox{\href{https://www.grb.gov.tw/search/planDetail?id=14515711}{MOST111-2410-H002-230}}}{112年}
+\projitem{農家繼承的經濟分析-以台灣為例，\mbox{科技部}，\mbox{\href{https://www.grb.gov.tw/search/planDetail?id=14515711}{MOST 111-2410-H-002-230}}}{112年}
 \projitem{\tightCJK{111年度}「建立農地資源決策評估及永續利用」之「農地價格指數評估與建立」，\mbox{行政院農業委員會}，\mbox{111農科-3.1.3-企-Q2(2)}}{111年}
-\projitem{食品可及性與市場競爭對房價之影響--以台灣便利商店為例，\mbox{科技部}，\mbox{\href{https://www.grb.gov.tw/search/planDetail?id=13876061}{MOST110-2410-H002-219}}}{111年}
-\projitem{臺灣農民職業傷害保險制度的經濟分析，\mbox{科技部}，\mbox{\href{https://www.grb.gov.tw/search/planDetail?id=13536427}{MOST109-2410-H002-128}}}{110年}
+\projitem{食品可及性與市場競爭對房價之影響--以台灣便利商店為例，\mbox{科技部}，\mbox{\href{https://www.grb.gov.tw/search/planDetail?id=13876061}{MOST 110-2410-H-002-219}}}{111年}
+\projitem{臺灣農民職業傷害保險制度的經濟分析，\mbox{科技部}，\mbox{\href{https://www.grb.gov.tw/search/planDetail?id=13536427}{MOST 109-2410-H-002-128}}}{110年}
 \projitem{\tightCJK{109年度}「鄉村發展研究學術合作計畫－評估農村再生計畫對農家勞動力與休閒農業參與的影響」，\mbox{行政院農業委員會}，\mbox{109農再-2.1.3-1.3-企-015}}{109年}
 \nopagebreak
-\projitem{共享經濟對農地價格之影響-以台灣為例，\mbox{科技部}，\mbox{\href{https://www.grb.gov.tw/search/planDetail?id=13130874}{MOST108-2410-H002-053}}}{109年}
+\projitem{共享經濟對農地價格之影響-以台灣為例，\mbox{科技部}，\mbox{\href{https://www.grb.gov.tw/search/planDetail?id=13130874}{MOST 108-2410-H-002-053}}}{109年}
 \end{hanglist}
 ```
 
