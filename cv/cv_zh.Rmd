@@ -206,7 +206,7 @@ header-includes:
 
 `\dated{\mbox{114年}}{`{=latex}實踐大學，[\tightCJK{114學年度}教師全英語授課課程獎勵](https://yyliou.github.io/yyliou/cv/cert/award-2025-emi-teaching.pdf)（1.5 倍鐘點費）`}`{=latex}
 
-`\dated{\mbox{114年}}{`{=latex}國家科學及技術委員會，補助國內研究生出席國際學術會議（新臺幣 30,000 元）`}`{=latex}
+`\dated{\mbox{114年}}{`{=latex}國家科學及技術委員會，補助國內研究生出席國際學術會議（`\mbox{NSTC114-2922-I-002-685}`{=latex}，新臺幣 30,000 元）`}`{=latex}
 
 `\dated{\mbox{114年}}{`{=latex}社團法人國立臺灣大學農業經濟學系全國系友會，[母系學生出國參與學術研討會補助獎學金](https://yyliou.github.io/yyliou/cv/cert/award-2025-alumni-conference-travel.pdf)（新臺幣 10,000 元）`}`{=latex}
 

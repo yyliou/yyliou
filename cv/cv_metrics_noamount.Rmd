@@ -213,7 +213,7 @@ Environmental Economics and Natural Resource Management; Transportation Economic
 
 `\dated{2025}{`{=latex}[2025 English-Medium Instruction (EMI) Course Award](https://yyliou.github.io/yyliou/cv/cert/award-2025-emi-teaching.pdf), Shih Chien University`}`{=latex}
 
-`\dated{2025}{`{=latex}Conference Travel Grant, National Science and Technology Council`}`{=latex}
+`\dated{2025}{`{=latex}Conference Travel Grant, National Science and Technology Council (`\mbox{NSTC114-2922-I-002-685}`{=latex})`}`{=latex}
 
 `\dated{2025}{`{=latex}[Conference Travel Scholarship](https://yyliou.github.io/yyliou/cv/cert/award-2025-alumni-conference-travel.pdf), National Alumni Association of the Department of Agricultural Economics, National Taiwan University`}`{=latex}
 
