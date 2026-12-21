@@ -181,7 +181,7 @@ Environmental Economics and Natural Resource Management; Transportation Economic
 
 `\hangitem{6.}`{=latex}Cleaner air and smaller transfers: Housing-market responses to a coal-reduction policy (with Hung-Hao Chang and David Zilberman). (\journal{Habitat International}, first-round revision)
 
-`\hangitem{5.}`{=latex}Does adopting a forest restoration program affect firms' financial performance? A doubly robust machine learning approach (with Hung-Hao Chang and Hsiao-Chiao Sun). (under review)
+`\hangitem{5.}`{=latex}Does adopting a forest restoration program affect firms' financial performance? A doubly robust machine learning approach (with Hung-Hao Chang and Hsiao-Chiao Sun). (\journal{Forest Policy and Economics}, first-round revision)
 
 `\hangitem{4.}`{=latex}From gasoline to electric: Economic and environmental impacts of taxi electrification (with Hung-Hao Chang). (in preparation for submission)
 
@@ -209,9 +209,9 @@ Environmental Economics and Natural Resource Management; Transportation Economic
 
 `\dated{2026}{`{=latex}[2025 Doctoral Student Academic Paper Award](https://yyliou.github.io/yyliou/cv/cert/award-2025-student-academic-paper.pdf), College of Bioresources and Agriculture, National Taiwan University (US\$240)`}`{=latex}
 
-`\dated{2025}{`{=latex}[2025 CMC Magnetics Corporation Outstanding Student Research Award](https://yyliou.github.io/yyliou/cv/cert/award-2025-cmc-outstanding-student-research.pdf), College of Bioresources and Agriculture, National Taiwan University (US\$1,520)`}`{=latex}
+`\dated{2025, 2026}{`{=latex}[2024](https://yyliou.github.io/yyliou/cv/cert/award-2025-emi-teaching.pdf) and 2025 English-Medium Instruction (EMI) Course Awards, Shih Chien University (1.5 times the regular hourly teaching pay)`}`{=latex}
 
-`\dated{2025}{`{=latex}[2025 English-Medium Instruction (EMI) Course Award](https://yyliou.github.io/yyliou/cv/cert/award-2025-emi-teaching.pdf), Shih Chien University (1.5 times the regular hourly teaching pay)`}`{=latex}
+`\dated{2025}{`{=latex}[2025 CMC Magnetics Corporation Outstanding Student Research Award](https://yyliou.github.io/yyliou/cv/cert/award-2025-cmc-outstanding-student-research.pdf), College of Bioresources and Agriculture, National Taiwan University (US\$1,520)`}`{=latex}
 
 `\dated{2025}{`{=latex}Conference Travel Grant, National Science and Technology Council (`\mbox{NSTC 114-2922-I-002-685}`{=latex}, US\$910)`}`{=latex}
 

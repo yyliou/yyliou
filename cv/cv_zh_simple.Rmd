@@ -170,7 +170,7 @@ header-includes:
 
 `\hangitem{6.}`{=latex}Cleaner air and smaller transfers: Housing-market responses to a coal-reduction policy (with Hung-Hao Chang and David Zilberman).（\journal{Habitat International}，第一輪修訂中）
 
-`\hangitem{5.}`{=latex}Does adopting a forest restoration program affect firms' financial performance? A doubly robust machine learning approach (with Hung-Hao Chang and Hsiao-Chiao Sun).\mbox{（審查中）}
+`\hangitem{5.}`{=latex}Does adopting a forest restoration program affect firms' financial performance? A doubly robust machine learning approach (with Hung-Hao Chang and Hsiao-Chiao Sun).（\journal{Forest Policy and Economics}，第一輪修訂中）
 
 `\hangitem{4.}`{=latex}From gasoline to electric: Economic and environmental impacts of taxi electrification (with Hung-Hao Chang).\mbox{（準備投稿中）}
 
@@ -194,9 +194,9 @@ header-includes:
 
 `\dated{\mbox{115年}}{`{=latex}國立臺灣大學生物資源暨農學院，[\tightCJK{114學年度}博士班學生學術論文獎](https://yyliou.github.io/yyliou/cv/cert/award-2025-student-academic-paper.pdf)（新臺幣 8,000 元）`}`{=latex}
 
-`\dated{\mbox{114年}}{`{=latex}國立臺灣大學生物資源暨農學院，[\tightCJK{114年}中環傑出學生研究獎](https://yyliou.github.io/yyliou/cv/cert/award-2025-cmc-outstanding-student-research.pdf)（新臺幣 50,000 元）`}`{=latex}
+`\dated{\mbox{114年、115年}}{`{=latex}實踐大學，[\tightCJK{113}](https://yyliou.github.io/yyliou/cv/cert/award-2025-emi-teaching.pdf)\tightCJK{、114學年度}教師全英語授課課程獎勵（1.5 倍鐘點費）`}`{=latex}
 
-`\dated{\mbox{114年}}{`{=latex}實踐大學，[\tightCJK{114學年度}教師全英語授課課程獎勵](https://yyliou.github.io/yyliou/cv/cert/award-2025-emi-teaching.pdf)（1.5 倍鐘點費）`}`{=latex}
+`\dated{\mbox{114年}}{`{=latex}國立臺灣大學生物資源暨農學院，[\tightCJK{114年}中環傑出學生研究獎](https://yyliou.github.io/yyliou/cv/cert/award-2025-cmc-outstanding-student-research.pdf)（新臺幣 50,000 元）`}`{=latex}
 
 `\dated{\mbox{114年}}{`{=latex}國家科學及技術委員會，補助國內研究生出席國際學術會議（`\mbox{NSTC 114-2922-I-002-685}`{=latex}，新臺幣 30,000 元）`}`{=latex}
 
