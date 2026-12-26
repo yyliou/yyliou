@@ -197,6 +197,8 @@ Environmental Economics and Natural Resource Management; Transportation Economic
 
 `\dated{2026}{`{=latex}[2025 Doctoral Student Academic Paper Award](https://yyliou.github.io/yyliou/cv/cert/award-2025-student-academic-paper.pdf), College of Bioresources and Agriculture, National Taiwan University (US\$240)`}`{=latex}
 
+`\dated{2026}{`{=latex}[World Top 20% Scholar](https://yyliou.github.io/yyliou/cv/cert/award-2026-scholarlyindex.pdf), ScholarlyIndex 2026 Official Edition`}`{=latex}
+
 `\dated{2025, 2026}{`{=latex}[2025](https://yyliou.github.io/yyliou/cv/cert/award-2025-emi-teaching.pdf) and 2026 English-Medium Instruction (EMI) Course Awards, Shih Chien University (1.3–1.6 times the regular hourly teaching pay)`}`{=latex}
 
 `\dated{2025}{`{=latex}[2025 CMC Magnetics Corporation Outstanding Student Research Award](https://yyliou.github.io/yyliou/cv/cert/award-2025-cmc-outstanding-student-research.pdf), College of Bioresources and Agriculture, National Taiwan University (US\$1,520)`}`{=latex}
