@@ -308,6 +308,8 @@ header-includes:
 
 `\dated{\mbox{108學年下學期}}{`{=latex}數量方法（碩士國際專班，3 學分；[張宏浩](https://sites.google.com/view/hh-chang)教授；全英語授課）`}`{=latex}
 
+`\addtolength{\parskip}{-0.7pt}`{=latex}
+
 # 研究計畫
 
 ## **研究助理**
@@ -349,7 +351,7 @@ header-includes:
 
 ## **學術服務**
 
-`\enlargethispage{\baselineskip}`{=latex}[期刊審稿](https://yyliou.github.io/yyliou/cv/cert/referee-certificates.pdf)：[*Agribusiness*](https://onlinelibrary.wiley.com/journal/15206297)`\nobreak `{=latex}（5）；[*Business Strategy and the Environment*](https://onlinelibrary.wiley.com/journal/10990836)`\nobreak `{=latex}（1）；[*Communications Sustainability*](https://www.nature.com/commssustain/)`\nobreak `{=latex}（1）；[*Criminology & Public Policy*](https://onlinelibrary.wiley.com/journal/17459133)`\nobreak `{=latex}（1）；[*Food Policy*](https://www.sciencedirect.com/journal/food-policy)`\nobreak `{=latex}（2）；[*Managerial and Decision Economics*](https://onlinelibrary.wiley.com/journal/10991468)`\nobreak `{=latex}（1）；[*Sustainable Development*](https://onlinelibrary.wiley.com/journal/10991719)`\nobreak `{=latex}（1）；[*Traffic Injury Prevention*](https://www.tandfonline.com/journals/gcpi20)`\nobreak `{=latex}（2）；[*World Development Sustainability*](https://www.sciencedirect.com/journal/world-development-sustainability)`\nobreak `{=latex}（1）；*Frontiers in*：[*Climate*](https://www.frontiersin.org/journals/climate)`\nobreak `{=latex}（3）、[*Environmental Economics*](https://www.frontiersin.org/journals/environmental-economics)`\nobreak `{=latex}（1）、[*Environmental Science*](https://www.frontiersin.org/journals/environmental-science)`\nobreak `{=latex}（1）、[*Nutrition*](https://www.frontiersin.org/journals/nutrition)`\nobreak `{=latex}（1）、[*Political Science*](https://www.frontiersin.org/journals/political-science)`\nobreak `{=latex}（1）、[*Sustainable Food Systems*](https://www.frontiersin.org/journals/sustainable-food-systems)`\nobreak `{=latex}（1）
+`\enlargethispage{\baselineskip}`{=latex}[期刊審稿](https://yyliou.github.io/yyliou/cv/cert/referee-certificates.pdf)：[*Agribusiness*](https://onlinelibrary.wiley.com/journal/15206297)`\nobreak `{=latex}（5）；[*Business Strategy and the Environment*](https://onlinelibrary.wiley.com/journal/10990836)`\nobreak `{=latex}（1）；[*Communications Sustainability*](https://www.nature.com/commssustain/)`\nobreak `{=latex}（1）；[*Criminology & Public Policy*](https://onlinelibrary.wiley.com/journal/17459133)`\nobreak `{=latex}（1）；[*Food Policy*](https://www.sciencedirect.com/journal/food-policy)`\nobreak `{=latex}（2）；[*Journal of Public Transportation*](https://www.sciencedirect.com/journal/journal-of-public-transportation)`\nobreak `{=latex}（1）；[*Managerial and Decision Economics*](https://onlinelibrary.wiley.com/journal/10991468)`\nobreak `{=latex}（1）；[*Sustainable Development*](https://onlinelibrary.wiley.com/journal/10991719)`\nobreak `{=latex}（1）；[*Traffic Injury Prevention*](https://www.tandfonline.com/journals/gcpi20)`\nobreak `{=latex}（2）；[*World Development Sustainability*](https://www.sciencedirect.com/journal/world-development-sustainability)`\nobreak `{=latex}（1）；*Frontiers in*：[*Climate*](https://www.frontiersin.org/journals/climate)`\nobreak `{=latex}（3）、[*Environmental Economics*](https://www.frontiersin.org/journals/environmental-economics)`\nobreak `{=latex}（1）、[*Environmental Science*](https://www.frontiersin.org/journals/environmental-science)`\nobreak `{=latex}（1）、[*Nutrition*](https://www.frontiersin.org/journals/nutrition)`\nobreak `{=latex}（1）、[*Political Science*](https://www.frontiersin.org/journals/political-science)`\nobreak `{=latex}（1）、[*Sustainable Food Systems*](https://www.frontiersin.org/journals/sustainable-food-systems)`\nobreak `{=latex}（1）
 
 ## **社會服務**
 
@@ -366,6 +368,8 @@ header-includes:
 `\dated{\mbox{106年–107年}}{`{=latex}中國國民黨，[第二十屆第一任中央常務委員](https://yyliou.github.io/yyliou/cv/cert/service-2017-kmt-central-standing-committee.pdf)`}`{=latex}
 
 `\dated{\mbox{105年–108年}}{`{=latex}臺中市政府，[第一、二、三屆青年事務審議會青年代表](https://yyliou.github.io/yyliou/cv/cert/service-2018-taichung-youth-review.pdf)`}`{=latex}
+
+`\addtolength{\parskip}{0.7pt}`{=latex}
 
 # 媒體報導
 
