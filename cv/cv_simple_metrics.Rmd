@@ -134,7 +134,7 @@ Environmental Economics and Natural Resource Management; Transportation Economic
 
 `\hangitem{2.}`{=latex}`\looseness=-1`{=latex}**Liou, Yu-You**, Hung-Hao Chang\corr{}, and Jeffrey C. Begun. 2025. "Rooftop photovoltaics adoption and farm revenue." \journal{Agribusiness}. Advance online publication. \newline <https://doi.org/10.1002/agr.70035> \newline \jmetric{SCIE, SSCI, Scopus, EconLit. ABDC C.\jbreak JIF=2.4. \#196/627 (31.3\%) in Economics (Q2).}
 
-`\hangitem{1.}`{=latex}**Liou, Yu-You**, Hung-Hao Chang\corr{}, and Jeffrey C. Begun. 2025. "The impact of the carbon border adjustment mechanism policy on international trade and market competition — A theoretical justification." \journal{The Singapore Economic Review}. Advance online publication. \newline <https://doi.org/10.1142/S0217590825500328> \newline \jmetric{SSCI, Scopus, EconLit. ABDC B.\jbreak JIF=1.2. \#379/627 (60.4\%) in Economics (Q3).}
+`\hangitem{1.}`{=latex}**Liou, Yu-You**, Hung-Hao Chang\corr{}, and Jeffrey C. Begun. 2025. "The impact of the carbon border adjustment mechanism policy on international trade and market competition — A theoretical justification." \journal{The Singapore Economic Review}. Advance online publication. \newline <https://doi.org/10.1142/S0217590825500328> \newline \jmetric{SSCI, Scopus, EconLit. ABDC B.\jbreak JIF=1.2. \#376/627 (60.0\%) in Economics (Q3).}
 
 ```{=latex}
 \end{hanglist}
